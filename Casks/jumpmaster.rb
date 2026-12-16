@@ -3,8 +3,8 @@
 # that file goes to Casks/jumpmaster.rb in moabbas7/homebrew-jumpmaster.
 #   brew install --cask moabbas7/jumpmaster/jumpmaster
 cask "jumpmaster" do
-  version "0.1.2"
-  sha256 "7ea267b7b144a9105835f7f5987b6db50f7608bd1ba0a19cdaf834aa87f4a279"
+  version "0.1.3"
+  sha256 "cab5cbb21e7db6f9e2bb2f5a52348a002564ebd448eab0832ddfc6e0809d67bc"
 
   url "https://github.com/moabbas7/jumpmaster/releases/download/v#{version}/Jumpmaster-macOS.dmg"
   name "Jumpmaster"
